@@ -13,3 +13,6 @@ This Wiki will outline the rationale behind the use of Git for this project, alo
 
 2. Collaborative and Popular
 Git's widespread use has made it the industry standard for version management. Its integration with the most well-known source code storage services, including GitHub, GitLab, and Bitbucket, facilitates collaboration on projects with developers from around the globe. Git ensures that the Dailus Clone project follows best practices in modern development workflows, which facilitates contributions from external developers.
+
+3. Integration with Continuous Integration and Deployment (CI/CD) Tools
+Git integrates seamlessly with popular CI/CD tools like Jenkins, Travis CI, and CircleCI. This makes it easy to automatically run tests, build the application, and deploy changes to staging or production environments. For the Dailus Clone, this integration ensures that our development process is streamlined and that we can continuously deliver new features and fixes in an automated, error-free manner.
